@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "332252210020",
+    "project_id": "zutrade-b5bf6",
+    "storage_bucket": "zutrade-b5bf6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332252210020:android:9103b530fccbf72dd61071",
+        "android_client_info": {
+          "package_name": "com.example.zutrade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfo1ani70YzDNxAGNN0XCcZUPynkTzPug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
